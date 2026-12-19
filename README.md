@@ -247,7 +247,4 @@ Para a evolução deste projeto para um ambiente de produção, recomenda-se as 
 7.  **Segurança e Compliance**: Implementar gerenciamento de secrets (ex: HashiCorp Vault), autenticação robusta, criptografia de dados em trânsito e em repouso, e auditoria completa para garantir a segurança e conformidade com regulamentações.
 8.  **Otimização de Performance**: Continuar otimizando queries SQL, estratégias de indexação e particionamento no PostgreSQL para lidar com volumes crescentes de dados.
 
----
-
-*Documentação gerada por Manus AI - Versão 1.1*
 
