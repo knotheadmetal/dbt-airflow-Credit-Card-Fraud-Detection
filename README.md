@@ -10,7 +10,7 @@ A arquitetura proposta adere aos princípios de **DataOps**, promovendo a colabo
 
 ### Padrões Arquiteturais
 
-#### Medallion Architecture (Bronze, Silver, Gold)
+#### Medallion Architecture (Bronze, Silver, Gold) 
 
 A **Medallion Architecture** é um padrão de design de data lakehouse que organiza os dados em camadas progressivamente refinadas, cada uma com um propósito específico e oferecendo diferentes níveis de qualidade e estruturação. Este modelo garante a integridade dos dados, a capacidade de reprocessamento e a otimização para consumo.
 
